@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "grantzy": {
+      "type": "http",
+      "url": "https://grantzy.com/mcp"
+    }
+  }
+}
