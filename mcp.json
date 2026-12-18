@@ -1,0 +1,19 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "grantzy": {
+      "type": "streamable-http",
+      "url": "https://grantzy.com/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://grantzy.com/oauth/authorize/",
+            "tokenUrl": "https://grantzy.com/oauth/token/",
+            "client": {"mode": "cimd"}
+          }
+        }
+      }
+    }
+  }
+}
