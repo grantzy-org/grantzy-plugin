@@ -28,7 +28,7 @@ Solo se cambia i bandi e non è già in Grantzy, in una domanda sola: che invest
 
 ## Altri casi
 
-- **«A quali clienti va bene questo bando?»** Non c'è una ricerca unica. Leggi a chi si rivolge, fatti dire quali aziende guardare, poi `list_company_grants` con `query` su ognuna. Di' quali hai guardato.
+- **«A quali clienti va bene questo bando?»** `list_grant_companies`, con l'id del bando dato da `search_grants`. Di' prima le aziende a cui proporlo, col perché («da_proporre»), poi quelle a cui va chiesto qualcosa («da_chiedere»), poi le altre con ciò che dice «filtri». Se c'è «senza_dati», di' quali aziende non sono state confrontate. Se le «pagine» sono più di una, di' quante aziende sono in tutto.
 - **Solo il Catalogo.** Niente aziende: `search_grants` con i filtri che il consulente dice (regione, dimensione, ATECO, spesa). Di' quali dati non hai filtrato.
 
 Fermati quando il bando è scelto. Verifica e domanda sono lavori a parte: si cominciano quando li chiede.
