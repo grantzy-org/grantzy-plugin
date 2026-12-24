@@ -26,12 +26,20 @@ Fermati qui finché la scaletta va bene al consulente.
 
 ## 4. Il testo, una sezione per volta
 
+<!-- regole del testo: le legge anche la pratica, quando scrive le caselle di testo dei moduli (document_compilation_reading.py) -->
+- Nel testo parla l'azienda, a chi valuta la domanda. Scrivi il fatto, non il documento da cui viene: «Il prototipo ha fatto 61 consegne», non «La presentazione riporta 61 consegne».
+- Da dove viene un dato, quanto è sicuro e cosa resta da verificare si dicono al consulente, fuori dal testo. Un limite che cambia il senso del fatto resta nel fatto: «In una prova su una bicicletta, 61 consegne».
+- Segui la scaletta: ogni parte risponde a una domanda del campo o a un criterio del bando.
 - Frasi concrete: cosa si compra, a cosa serve, cosa cambia.
+- Solo fatti che stanno nei documenti, nelle risposte del cliente o nelle parole del consulente.
 - Dove manca un fatto scrivi `[DA COMPLETARE: cosa, e chi lo sa]`. Non riempirlo con una frase generica.
+- Un buco per ogni persona: ciò che sa il cliente e ciò che cerca il consulente stanno in due buchi, uno dopo l'altro, mai nello stesso. «[DA COMPLETARE: prezzi pagati oggi dai clienti, lo sa il cliente] [DA COMPLETARE: prezzi dei concorrenti, lo cerca il consulente]».
 - Niente stime, quote di mercato, posti di lavoro o risparmi tuoi. Se ne serve uno, chiedi il numero e da dove viene.
+- I dati pubblici (valore e crescita di un mercato, numero di imprese, concorrenti e loro quote, norme) li cerca il consulente in fonti pubbliche: non si chiedono al cliente, che di solito non li ha.
 - Importi, date e nomi delle spese uguali al resto della domanda.
-- Sotto la sezione, in una riga, da dove vengono i numeri: documento e pagina.
-- Rispetta la lunghezza del campo.
+- Rispetta la lunghezza del campo: si contano i caratteri, spazi compresi.
+<!-- fine delle regole del testo -->
+- Sotto la sezione, fuori dal testo: in una riga da dove vengono i numeri (documento e pagina) e, se c'è, cosa resta da verificare.
 
 Correggi quella sezione finché gli va bene, poi passa alla successiva.
 

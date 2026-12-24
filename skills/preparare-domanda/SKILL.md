@@ -17,7 +17,7 @@ Se c'è già una verifica con esito «Non può partecipare», dillo e chiedi se 
 
 **Chiede un modulo solo.** Solo quello. Se `read_pratica` dice che la pratica c'è già, il modulo si fa lì: `prepare_pratica` con l'`item` di quel modulo, così resta nella pratica e usa i documenti del suo progetto. Mai `fill_form` su una pratica aperta: farebbe un modulo suo, fuori dalla pratica. Se la pratica non c'è, `fill_form` e `read_form` per ciò che manca; non aprirla: proponi pratica e verifica in una riga, dopo.
 
-**Chiede la domanda, o la pratica.** `open_pratica`, poi `prepare_pratica`: fa insieme verifica e moduli. Mentre va, `read_pratica` mostra già le domande sul caso: falle subito. Finito, rileggi la pratica e riferisci i requisiti prima dei moduli.
+**Chiede la domanda, o la pratica.** `open_pratica`: se l'azienda ha almeno un documento Grantzy parte da solo e fa insieme verifica e moduli; senza documenti parte al primo che arriva. `prepare_pratica` solo dove la pratica offre «Fai partire Grantzy», «Continua» o «Riprova». Mentre va, `read_pratica` mostra già le domande sul caso: falle subito. Finito, rileggi la pratica e riferisci i requisiti prima dei moduli.
 
 **Se Grantzy risponde che in questo studio le pratiche non sono accese.** La stessa domanda si fa a pezzi:
 1. `read_eligibility_check`; se non c'è, `start_eligibility_check`, e aspetta l'esito.
