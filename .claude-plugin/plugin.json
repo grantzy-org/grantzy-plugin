@@ -1,8 +1,8 @@
 {
   "name": "grantzy",
   "displayName": "Grantzy",
-  "version": "1.0.4",
-  "description": "Il lavoro di uno studio di finanza agevolata: trovare i bandi per un cliente, verificare se può partecipare, preparare la domanda e scrivere la relazione.",
+  "version": "1.0.6",
+  "description": "Il lavoro di uno studio di finanza agevolata: trovare i bandi per un cliente, verificare se può partecipare, compilare i moduli ufficiali e scrivere la relazione.",
   "author": {
     "name": "Grantzy",
     "email": "info@grantzy.com",
