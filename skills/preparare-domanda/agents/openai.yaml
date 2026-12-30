@@ -1,7 +1,0 @@
-dependencies:
-  tools:
-    - type: "mcp"
-      value: "grantzy"
-      description: "Grantzy: the studio's companies, the grant catalogue, eligibility checks and official forms"
-      transport: "streamable_http"
-      url: "https://grantzy.com/mcp"
